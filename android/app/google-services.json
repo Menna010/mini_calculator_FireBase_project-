@@ -1,6 +1,7 @@
 {
   "project_info": {
     "project_number": "972979357633",
+    "firebase_url": "https://mini-product-catalog-default-rtdb.firebaseio.com",
     "project_id": "mini-product-catalog",
     "storage_bucket": "mini-product-catalog.firebasestorage.app"
   },

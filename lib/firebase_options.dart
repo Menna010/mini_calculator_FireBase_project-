@@ -54,14 +54,15 @@ class DefaultFirebaseOptions {
     appId: '1:972979357633:android:fa13eea20b874f58b55140',
     messagingSenderId: '972979357633',
     projectId: 'mini-product-catalog',
+    databaseURL: 'https://mini-product-catalog-default-rtdb.firebaseio.com',
     storageBucket: 'mini-product-catalog.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyD9dWSQDnOWKz2Yp0ybBh0MZ6gUqCBnqh0',
     appId: '1:972979357633:ios:0e28b629c88474cdb55140',
     messagingSenderId: '972979357633',
     projectId: 'mini-product-catalog',
+    databaseURL: 'https://mini-product-catalog-default-rtdb.firebaseio.com',
     storageBucket: 'mini-product-catalog.firebasestorage.app',
     iosBundleId: 'com.example.miniProductCatalog',
   );
