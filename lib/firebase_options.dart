@@ -50,12 +50,11 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyA1EVtOdxDbQfJ9bqhgulcR02hJTl4agEE',
-    appId: '1:972979357633:android:fa13eea20b874f58b55140',
-    messagingSenderId: '972979357633',
-    projectId: 'mini-product-catalog',
-    databaseURL: 'https://mini-product-catalog-default-rtdb.firebaseio.com',
-    storageBucket: 'mini-product-catalog.firebasestorage.app',
+    apiKey: 'AIzaSyC_vh93tzPCz2LT3_a0PrShQcuLvtgrb5A',
+    appId: '1:234121178791:android:d9c4d12dc729b7833fb582',
+    messagingSenderId: '234121178791',
+    projectId: 'mini-calculator-cs495',
+    storageBucket: 'mini-calculator-cs495.firebasestorage.app',
   );
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyD9dWSQDnOWKz2Yp0ybBh0MZ6gUqCBnqh0',

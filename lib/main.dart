@@ -4,7 +4,7 @@ import 'package:firebase_messaging/firebase_messaging.dart';
 
 import 'firebase_options.dart';
 import 'services/notification_service.dart';
-import 'screens/home_screen.dart';
+import 'screens/calculator_screen.dart';
 
 @pragma('vm:entry-point')
 Future<void> main() async {
@@ -26,12 +26,12 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Mini Product Catalog',
+      title: 'Mini Calculator',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
         useMaterial3: true,
       ),
-      home: HomeScreen(),
+      home: const CalculatorScreen(),
     );
   }
 }

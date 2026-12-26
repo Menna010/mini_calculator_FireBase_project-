@@ -4,8 +4,8 @@ import 'package:http/http.dart' as http;
 import 'package:image_picker/image_picker.dart';
 
 class CloudinaryService {
-  static const String cloudName = 'izmstqbu';
-  static const String uploadPreset = 'product_catalog_preset';
+static const String cloudName = 'x5ygy6gr';
+static const String uploadPreset = 'calculator_preset';
 
   Future<String> uploadImage(XFile image) async {
     final uri = Uri.parse(

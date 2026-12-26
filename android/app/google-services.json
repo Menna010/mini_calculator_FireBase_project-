@@ -1,14 +1,13 @@
 {
   "project_info": {
-    "project_number": "972979357633",
-    "firebase_url": "https://mini-product-catalog-default-rtdb.firebaseio.com",
-    "project_id": "mini-product-catalog",
-    "storage_bucket": "mini-product-catalog.firebasestorage.app"
+    "project_number": "234121178791",
+    "project_id": "mini-calculator-cs495",
+    "storage_bucket": "mini-calculator-cs495.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:972979357633:android:fa13eea20b874f58b55140",
+        "mobilesdk_app_id": "1:234121178791:android:d9c4d12dc729b7833fb582",
         "android_client_info": {
           "package_name": "com.example.mini_product_catalog"
         }
@@ -16,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyA1EVtOdxDbQfJ9bqhgulcR02hJTl4agEE"
+          "current_key": "AIzaSyC_vh93tzPCz2LT3_a0PrShQcuLvtgrb5A"
         }
       ],
       "services": {
